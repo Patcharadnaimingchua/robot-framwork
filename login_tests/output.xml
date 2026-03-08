@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.9.6 on darwin)" generated="2026-03-08T11:02:54.619552" rpa="false" schemaversion="5">
+<suite id="s1" name="Login Tests" source="/Users/patcharadnai/Desktop/robot_test/login_tests">
+<suite id="s1-s1" name="Valid Login" source="/Users/patcharadnai/Desktop/robot_test/login_tests/valid_login.robot">
+<test id="s1-s1-t1" name="Valid Login" line="9">
+<kw name="Open Browser To Login Page" owner="resource">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-08T11:02:54.688179" level="INFO">Opening browser 'Chrome' to base url 'https://www.saucedemo.com'.</msg>
+<arg>${LOGIN URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-08T11:02:54.688064" elapsed="1.194130"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-08T11:02:55.882550" elapsed="0.342203"/>
+</kw>
+<kw name="Login Page Should Be Open" owner="resource">
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2026-03-08T11:02:56.228714" level="INFO">Page title is 'Swag Labs'.</msg>
+<arg>Swag Labs</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2026-03-08T11:02:56.225677" elapsed="0.003105"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>id=user-name</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-03-08T11:02:56.228912" elapsed="0.007049"/>
+</kw>
+<status status="PASS" start="2026-03-08T11:02:56.225221" elapsed="0.010848"/>
+</kw>
+<status status="PASS" start="2026-03-08T11:02:54.687713" elapsed="1.548412"/>
+</kw>
+<kw name="Input Username" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-08T11:02:56.236750" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>id=user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-08T11:02:56.236581" elapsed="0.080178"/>
+</kw>
+<arg>standard_user</arg>
+<status status="PASS" start="2026-03-08T11:02:56.236350" elapsed="0.080664"/>
+</kw>
+<kw name="Input Password" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-08T11:02:56.317763" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-08T11:02:56.317612" elapsed="0.026144"/>
+</kw>
+<arg>secret_sauce</arg>
+<status status="PASS" start="2026-03-08T11:02:56.317401" elapsed="0.026448"/>
+</kw>
+<kw name="Submit Credentials" owner="resource">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-08T11:02:56.344321" level="INFO">Clicking button 'id=login-button'.</msg>
+<arg>id=login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-08T11:02:56.344200" elapsed="0.030276"/>
+</kw>
+<status status="PASS" start="2026-03-08T11:02:56.344022" elapsed="0.030548"/>
+</kw>
+<kw name="Welcome Page Should Be Open" owner="resource">
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>/inventory.html</arg>
+<arg>10s</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-03-08T11:02:56.375018" elapsed="0.002967"/>
+</kw>
+<kw name="Location Should Be" owner="SeleniumLibrary">
+<msg time="2026-03-08T11:02:56.379308" level="INFO">Current location is 'https://www.saucedemo.com/inventory.html'.</msg>
+<arg>${WELCOME URL}</arg>
+<doc>Verifies that the current URL is exactly ``url``.</doc>
+<status status="PASS" start="2026-03-08T11:02:56.378110" elapsed="0.001239"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2026-03-08T11:02:56.380485" level="INFO">Page title is 'Swag Labs'.</msg>
+<arg>Swag Labs</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2026-03-08T11:02:56.379429" elapsed="0.001086"/>
+</kw>
+<status status="PASS" start="2026-03-08T11:02:56.374773" elapsed="0.005789"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-08T11:02:56.380734" elapsed="0.067609"/>
+</kw>
+<status status="PASS" start="2026-03-08T11:02:54.687410" elapsed="1.761099"/>
+</test>
+<doc>A test suite with a single test for valid login.
+
+This test has a workflow that is created using keywords in
+the imported resource file.</doc>
+<status status="PASS" start="2026-03-08T11:02:54.631721" elapsed="1.817066"/>
+</suite>
+<status status="PASS" start="2026-03-08T11:02:54.620283" elapsed="1.828815"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Login Tests" id="s1" pass="1" fail="0" skip="0">Login Tests</stat>
+<stat name="Valid Login" id="s1-s1" pass="1" fail="0" skip="0">Login Tests.Valid Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
